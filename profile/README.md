@@ -1,6 +1,6 @@
 # hoardDB
 
-hoardDB is a distributed database that stores data the way you read it. You pick the store that matches how you read the data (a queue, a stack, a map, an ordered map, a priority queue or a blob), and every user, order or device keeps its own.
+hoardDB is a distributed database: storage shaped by how you access your data. You pick the store that matches how you access it (a queue, a stack, a map, an ordered map, a priority queue or a blob), and every user, order or device keeps its own.
 
 ## Start
 
